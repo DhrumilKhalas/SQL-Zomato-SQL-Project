@@ -1,1 +1,0 @@
-# SQL-Zomato-SQL-Project
